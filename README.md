@@ -44,7 +44,6 @@ https://cad.onshape.com/documents/4fc3b71b01772681d883c97f/w/cad2a5591ffdc3dc252
 - I also don't really know how to upload the firmware to the microcontroller, so will also figure that out during build week (it's probably easier when I have the physical board anyway).
 
 ## BOM
-# Bill of Materials (BOM)
 
 | **Part** | **Qty** | **Unit** | **Total** | **Vendor** |
 | -------- | ------- | -------- | --------- | ---------- |
