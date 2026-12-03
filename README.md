@@ -43,4 +43,20 @@ https://cad.onshape.com/documents/4fc3b71b01772681d883c97f/w/cad2a5591ffdc3dc252
 - Will be working on firmware during build week.
 - I also don't really know how to upload the firmware to the microcontroller, so will also figure that out during build week (it's probably easier when I have the physical board anyway).
 
+## BOM
+# Bill of Materials (BOM)
+
+| **Part** | **Qty** | **Unit** | **Total** | **Vendor** |
+| -------- | ------- | -------- | --------- | ---------- |
+| Waveshare ESP32-S3-Zero | 1 | $8.79 | $8.79 | AliExpress |
+| Kailh Choc Switch | 1 | $1.31 | $1.31 | AliExpress |
+| Rotary Encoder | 1 | $1.52 | $1.52 | AliExpress |
+| LED | 1 | $3.61 | $3.61 | AliExpress |
+| PCB | 1 | $4.00 | $4.00 | JLCPCB |
+| PLA| 71.7 | $1.43 | $1.43 | Amazon |
+| **Total** | | | **$20.66** | |
+
+This excludes shipping. I'm printing this for free at my robotics lab. 
+
+
 
