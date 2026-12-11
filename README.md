@@ -18,7 +18,9 @@
 
 ## PCB
 
-<img width="497" height="454" alt="Screenshot 2026-10-25 at 6 24 41 PM" src="https://github.com/user-attachments/assets/2e8ef418-8789-4cfc-9d8b-a1ad048c4663" />
+<img width="616" height="545" alt="Screenshot 2026-12-10 at 11 49 08 PM" src="https://github.com/user-attachments/assets/a4707a2e-05d1-4894-811f-c67647fd680f" />
+
+<img width="684" height="582" alt="Screenshot 2026-12-10 at 11 49 20 PM" src="https://github.com/user-attachments/assets/3e28c740-b2cd-46cc-a670-5a63ff5bc638" />
 
 - I drew some funny pictures on the front and the back.
 - It's basically the schematic but in 3D.
